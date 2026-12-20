@@ -28,3 +28,5 @@ jobs:
         run: cd apps/server && npx tsc --noEmit
       - name: TypeScript Check (Web)
         run: cd apps/web && npx tsc --noEmit
+      - name: Run API Integration Suite
+        run: cd apps/server && npm test
