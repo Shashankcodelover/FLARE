@@ -47,7 +47,7 @@ export function AuthPage({ onLogin }: AuthPageProps) {
   };
 
   const handleDemoMode = () => {
-    onLogin({ id: 'demo-123', email: 'demo@flare.local', role: 'hq', profile: { name: 'Demo User' } }, 'demo-token');
+    const now = new Date().toISOString(); onLogin({ _id: 'demo-123', email: 'demo@flare.local', role: 'hq', profile: { name: 'Demo User' }, createdAt: now, updatedAt: now }, 'demo-token');
   };
 
   if (showAuthForm) {
