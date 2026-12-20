@@ -75,7 +75,7 @@ export function AdminPanel({ isOpen, onClose, token }: AdminPanelProps) {
                     <div className="text-xs text-slate-500">{u.email}</div>
                   </td>
                   <td className="py-3 pr-4">
-                    <Badge variant={u.role === 'admin' ? 'danger' : 'ghost'} className="text-xs">
+                    <Badge variant={u.role === 'admin' ? 'danger' : 'default'} className="text-xs">
                       {u.role.toUpperCase()}
                     </Badge>
                   </td>
