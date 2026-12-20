@@ -249,7 +249,7 @@ export function GeospatialDashboard({ socket, volunteers, selectedVolunteerId, o
 
         {drawnPoints.length > 0 && (
           <Polygon
-            positions={drawnPoints.map(([lng, lat]) => [lat, lng])}
+            positions={drawnPoints.map(([lng, lat]) => [lat, lng] as [number, number])}
             pathOptions={{
               color: isContrast ? '#00ff00' : '#38bdf8',
               fillColor: isContrast ? 'transparent' : 'rgba(56,189,248,0.2)',
@@ -262,7 +262,7 @@ export function GeospatialDashboard({ socket, volunteers, selectedVolunteerId, o
 
         {selectedPath && (
           <Polyline
-            positions={selectedPath.map(([lng, lat]) => [lat, lng])}
+            positions={selectedPath.map(([lng, lat]) => [lat, lng] as [number, number])}
             pathOptions={{
               color: isContrast ? '#00ff00' : '#a78bfa',
               weight: 4,
