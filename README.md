@@ -1,4 +1,9 @@
-# Decentralized Disaster Response & Resource Geofencing System (Project Mirage)
+﻿# Decentralized Disaster Response & Resource Geofencing System (Project Mirage)
+
+[![CI](https://github.com/Shashankcodelover/FLARE/actions/workflows/ci.yml/badge.svg)](https://github.com/Shashankcodelover/FLARE/actions)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/Shashankcodelover/FLARE)](https://github.com/Shashankcodelover/FLARE/releases)
+
 
 A disaster response coordination platform providing geospatial geofencing, peer-to-peer data synchronization, resource inventory tracking, and interactive mapping for emergency operations.
 
@@ -126,3 +131,4 @@ npm run build
 
 - 📖 **[SETUP.md](SETUP.md)**: Detailed environment variable guide and workspace inventory.
 - 📖 **[EXPLAINER.md](EXPLAINER.md)**: Architecture notes on geofencing, CRDTs, and WebRTC mesh sync.
+
