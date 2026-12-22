@@ -47,7 +47,7 @@ A disaster response coordination platform providing geospatial geofencing, peer-
 
 - **Monorepo**: Turborepo, npm workspaces
 - **Frontend**: React 19, TypeScript, Vite, Tailwind CSS, Framer Motion, Leaflet, React-Leaflet, Yjs
-- **Backend API**: Node.js, Express 5, Socket.io, Mongoose (MongoDB 7 `2dsphere`), Redis (`ioredis`, `@socket.io/redis-adapter`), Pino, Helmet, Zod, jsonwebtoken
+- **Backend API**: Node.js, Express 5, Socket.io, Mongoose (MongoDB 7 `2dsphere`), Redis (`ioredis`, `@socket.io/redis-adapter`), Pino, Helmet, Zod, jsonwebtoken, [`@shashankcodelover/geo-crdt`](https://www.npmjs.com/package/@shashankcodelover/geo-crdt)
 - **Infrastructure**: Docker, Docker Compose, Nginx (Alpine)
 
 ---
